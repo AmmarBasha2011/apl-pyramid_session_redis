@@ -1,0 +1,20 @@
+{
+  "name": "pyramid_session_redis",
+  "package": "pyramid_session_redis",
+  "version": "1.0.0",
+  "title": "مكتبة pyramid_session_redis — مكتبة pyramid_session_redis للغة APL للغة APL",
+  "description": "مكتبة pyramid_session_redis للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_session_redis.",
+  "entry": "pyramid_session_redis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyramid_session_redis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyramid_session_redis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_session_redis"
+}
