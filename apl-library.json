@@ -3,7 +3,7 @@
  "package": "pyramid_session_redis",
  "version": "1.0.0",
  "title": "مكتبة pyramid_session_redis للغة APL",
- "description": "مكتبة pyramid_session_redis للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_session_redis.",
+ "description": "جلسات مخزّنة في Redis بأسماء عربية: المصنع والاتصال والكوكيز.",
  "entry": "pyramid_session_redis_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
